@@ -1,0 +1,17 @@
+# Environments & secrets
+.venv/
+.env
+.env.*
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Data & artifacts
+data/
+outputs/
+samples/
+
+# Misc
+.DS_Store
+
